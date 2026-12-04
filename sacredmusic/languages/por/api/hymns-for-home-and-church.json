@@ -15874,11 +15874,7 @@
         "revelação",
         "súplica"
       ],
-      "voicings": [
-        {
-          "name": "Unison"
-        }
-      ],
+      "voicings": [],
       "assets": [
         {
           "assetType": "AUDIO_VOCAL_CONGREGATION",

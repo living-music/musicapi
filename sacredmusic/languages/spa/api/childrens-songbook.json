@@ -17042,11 +17042,7 @@
       "sheetMusicAvailable": true,
       "videoAvailable": false,
       "tags": [],
-      "voicings": [
-        {
-          "name": "Unison"
-        }
-      ],
+      "voicings": [],
       "assets": [
         {
           "assetType": "AUDIO_ACCOMPANIMENT",
@@ -17217,11 +17213,7 @@
       "tags": [
         "música"
       ],
-      "voicings": [
-        {
-          "name": "Unison"
-        }
-      ],
+      "voicings": [],
       "assets": [
         {
           "assetType": "AUDIO_ACCOMPANIMENT",
