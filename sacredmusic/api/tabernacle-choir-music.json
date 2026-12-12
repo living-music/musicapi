@@ -4998,9 +4998,1233 @@
           }
         }
       ]
+    },
+    {
+      "title": "Away in a Manger",
+      "slug": "away-in-a-manger-tabernacle-choir",
+      "bookSlug": "tabernacle-choir-music",
+      "bookSectionTitle": "2026",
+      "songNumber": "",
+      "songDate": "2026-12-01",
+      "arrangers": [
+        {
+          "personName": "Mack Wilberg"
+        }
+      ],
+      "artists": [],
+      "authors": [],
+      "composers": [],
+      "instrumentations": [],
+      "musicalFeatures": [],
+      "recordingAvailable": true,
+      "sheetMusicAvailable": false,
+      "videoAvailable": false,
+      "tags": [],
+      "voicings": [],
+      "assets": [
+        {
+          "assetType": "AUDIO_VOCAL_CONGREGATION",
+          "distributionUrl": "https://assets.churchofjesuschrist.org/04wss6y6lakc2bf7ozsamg0rcthwq3cgepi0xhsl-256k-en.mp3",
+          "duration": 230900,
+          "lang": "eng",
+          "title": "Away in a Manger",
+          "description": "A performance of “Away in a Manger” by the Tabernacle Choir and Orchestra at Temple Square.",
+          "seoDescription": "A performance of “Away in a Manger” by the Tabernacle Choir and Orchestra at Temple Square.",
+          "seoTitle": "Away in a Manger",
+          "shareableTitle": "Away in a Manger",
+          "thumbnail": {
+            "description": "Choir Pipes Logo White Gold Background",
+            "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/1920,/0/default",
+            "seoDescription": "Choir Pipes Logo White Gold Background",
+            "seoTitle": "No Title",
+            "shareableTitle": "No Title",
+            "title": "No Title",
+            "renditions": [
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!320%2C320/0/default",
+                "width": 320,
+                "height": 320
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!640%2C640/0/default",
+                "width": 640,
+                "height": 640
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!800%2C800/0/default",
+                "width": 800,
+                "height": 800
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!1280%2C1280/0/default",
+                "width": 1280,
+                "height": 1280
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!1600%2C1600/0/default",
+                "width": 1600,
+                "height": 1600
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!1920%2C1920/0/default",
+                "width": 1920,
+                "height": 1920
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!60%2C60/0/default",
+                "width": 60,
+                "height": 60
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!250%2C250/0/default",
+                "width": 250,
+                "height": 250
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!200%2C200/0/default",
+                "width": 200,
+                "height": 200
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!100%2C100/0/default",
+                "width": 100,
+                "height": 100
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!500%2C500/0/default",
+                "width": 500,
+                "height": 500
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Children, Go Where I Send Thee",
+      "slug": "children-go-where-i-send-thee-tabernacle-choir",
+      "bookSlug": "tabernacle-choir-music",
+      "bookSectionTitle": "2026",
+      "songNumber": "",
+      "songDate": "2026-12-01",
+      "arrangers": [
+        {
+          "personName": "Ryan T. Murphy"
+        }
+      ],
+      "artists": [],
+      "authors": [
+        {
+          "personName": "Anon."
+        }
+      ],
+      "composers": [
+        {
+          "personName": "Traditional melody"
+        }
+      ],
+      "instrumentations": [],
+      "musicalFeatures": [],
+      "recordingAvailable": true,
+      "sheetMusicAvailable": false,
+      "videoAvailable": false,
+      "tags": [],
+      "voicings": [],
+      "assets": [
+        {
+          "assetType": "AUDIO_VOCAL_CONGREGATION",
+          "distributionUrl": "https://assets.churchofjesuschrist.org/ersy33u6pc6m6pxha3l938xzu88bb0pu62ocs9hd-256k-en.mp3",
+          "duration": 196330,
+          "lang": "eng",
+          "title": "Children, Go Where I Send Thee",
+          "description": "A performance of “Children, Go Where I Send Thee” by the Tabernacle Choir and Orchestra at Temple Square.",
+          "seoDescription": "A performance of “Children, Go Where I Send Thee” by the Tabernacle Choir and Orchestra at Temple Square.",
+          "seoTitle": "Children, Go Where I Send Thee",
+          "shareableTitle": "Children, Go Where I Send Thee",
+          "thumbnail": {
+            "description": "Choir Pipes Logo White Gold Background",
+            "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/1920,/0/default",
+            "seoDescription": "Choir Pipes Logo White Gold Background",
+            "seoTitle": "No Title",
+            "shareableTitle": "No Title",
+            "title": "No Title",
+            "renditions": [
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!320%2C320/0/default",
+                "width": 320,
+                "height": 320
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!640%2C640/0/default",
+                "width": 640,
+                "height": 640
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!800%2C800/0/default",
+                "width": 800,
+                "height": 800
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!1280%2C1280/0/default",
+                "width": 1280,
+                "height": 1280
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!1600%2C1600/0/default",
+                "width": 1600,
+                "height": 1600
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!1920%2C1920/0/default",
+                "width": 1920,
+                "height": 1920
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!60%2C60/0/default",
+                "width": 60,
+                "height": 60
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!250%2C250/0/default",
+                "width": 250,
+                "height": 250
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!200%2C200/0/default",
+                "width": 200,
+                "height": 200
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!100%2C100/0/default",
+                "width": 100,
+                "height": 100
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!500%2C500/0/default",
+                "width": 500,
+                "height": 500
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Come, All Ye Shepherds",
+      "slug": "come-all-ye-shepherds-tabernacle-choir",
+      "bookSlug": "tabernacle-choir-music",
+      "bookSectionTitle": "2026",
+      "songNumber": "",
+      "songDate": "2026-12-01",
+      "arrangers": [
+        {
+          "personName": "Andrew Unsworth"
+        }
+      ],
+      "artists": [],
+      "authors": [
+        {
+          "personName": "Czeck folk tune"
+        }
+      ],
+      "composers": [
+        {
+          "personName": "Czech folk song"
+        }
+      ],
+      "instrumentations": [],
+      "musicalFeatures": [],
+      "recordingAvailable": true,
+      "sheetMusicAvailable": false,
+      "videoAvailable": false,
+      "tags": [],
+      "voicings": [],
+      "assets": [
+        {
+          "assetType": "AUDIO_VOCAL_CONGREGATION",
+          "distributionUrl": "https://assets.churchofjesuschrist.org/ln2vylbnal897tp5cqkthcawd2jq4o1fz0bei3tu-256k-en.mp3",
+          "duration": 92280,
+          "lang": "eng",
+          "title": "Come, All Ye Shepherds",
+          "description": "A performance of “Come, All Ye Shepherds” by the Tabernacle Choir and Orchestra at Temple Square.",
+          "seoDescription": "A performance of “Come, All Ye Shepherds” by the Tabernacle Choir and Orchestra at Temple Square.",
+          "seoTitle": "Come, All Ye Shepherds",
+          "shareableTitle": "Come, All Ye Shepherds",
+          "thumbnail": {
+            "description": "Choir Pipes Logo White Gold Background",
+            "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/1920,/0/default",
+            "seoDescription": "Choir Pipes Logo White Gold Background",
+            "seoTitle": "No Title",
+            "shareableTitle": "No Title",
+            "title": "No Title",
+            "renditions": [
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!320%2C320/0/default",
+                "width": 320,
+                "height": 320
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!640%2C640/0/default",
+                "width": 640,
+                "height": 640
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!800%2C800/0/default",
+                "width": 800,
+                "height": 800
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!1280%2C1280/0/default",
+                "width": 1280,
+                "height": 1280
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!1600%2C1600/0/default",
+                "width": 1600,
+                "height": 1600
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!1920%2C1920/0/default",
+                "width": 1920,
+                "height": 1920
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!60%2C60/0/default",
+                "width": 60,
+                "height": 60
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!250%2C250/0/default",
+                "width": 250,
+                "height": 250
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!200%2C200/0/default",
+                "width": 200,
+                "height": 200
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!100%2C100/0/default",
+                "width": 100,
+                "height": 100
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!500%2C500/0/default",
+                "width": 500,
+                "height": 500
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "For Unto Us a Child Is Born",
+      "slug": "for-unto-us-a-child-is-born-tabernacle-choir",
+      "bookSlug": "tabernacle-choir-music",
+      "bookSectionTitle": "2026",
+      "songNumber": "",
+      "songDate": "2026-12-01",
+      "arrangers": [],
+      "artists": [],
+      "authors": [],
+      "composers": [],
+      "instrumentations": [],
+      "musicalFeatures": [],
+      "recordingAvailable": true,
+      "sheetMusicAvailable": false,
+      "videoAvailable": false,
+      "tags": [],
+      "voicings": [],
+      "assets": [
+        {
+          "assetType": "AUDIO_VOCAL_CONGREGATION",
+          "distributionUrl": "https://assets.churchofjesuschrist.org/15d70za51rh79r2aujzx6bf9hjfq467n6pk1lkue-256k-en.mp3",
+          "duration": 242580,
+          "lang": "eng",
+          "title": "For Unto Us A Child is Born, from Messiah",
+          "description": "A performance of “For Unto Us a Child Is Born, from Messiah” by the Tabernacle Choir and Orchestra at Temple Square.",
+          "seoDescription": "A performance of “For Unto Us a Child Is Born, from Messiah” by the Tabernacle Choir and Orchestra at Temple Square.",
+          "seoTitle": "For Unto Us A Child is Born, from Messiah",
+          "shareableTitle": "For Unto Us A Child is Born, from Messiah",
+          "thumbnail": {
+            "description": "Choir Pipes Logo White Gold Background",
+            "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/1920,/0/default",
+            "seoDescription": "Choir Pipes Logo White Gold Background",
+            "seoTitle": "No Title",
+            "shareableTitle": "No Title",
+            "title": "No Title",
+            "renditions": [
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!320%2C320/0/default",
+                "width": 320,
+                "height": 320
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!640%2C640/0/default",
+                "width": 640,
+                "height": 640
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!800%2C800/0/default",
+                "width": 800,
+                "height": 800
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!1280%2C1280/0/default",
+                "width": 1280,
+                "height": 1280
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!1600%2C1600/0/default",
+                "width": 1600,
+                "height": 1600
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!1920%2C1920/0/default",
+                "width": 1920,
+                "height": 1920
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!60%2C60/0/default",
+                "width": 60,
+                "height": 60
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!250%2C250/0/default",
+                "width": 250,
+                "height": 250
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!200%2C200/0/default",
+                "width": 200,
+                "height": 200
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!100%2C100/0/default",
+                "width": 100,
+                "height": 100
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!500%2C500/0/default",
+                "width": 500,
+                "height": 500
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Hallelujah, from “Messiah”",
+      "slug": "hallelujah-tabernacle-choir",
+      "bookSlug": "tabernacle-choir-music",
+      "bookSectionTitle": "2026",
+      "songNumber": "",
+      "songDate": "2026-12-01",
+      "arrangers": [],
+      "artists": [],
+      "authors": [],
+      "composers": [],
+      "instrumentations": [],
+      "musicalFeatures": [],
+      "recordingAvailable": true,
+      "sheetMusicAvailable": false,
+      "videoAvailable": false,
+      "tags": [],
+      "voicings": [],
+      "assets": [
+        {
+          "assetType": "AUDIO_VOCAL_CONGREGATION",
+          "distributionUrl": "https://assets.churchofjesuschrist.org/zgup9mhtr0yg10b8m07wtq85duomrygl26qmjwm4-256k-en.mp3",
+          "duration": 231680,
+          "lang": "eng",
+          "title": "Hallelujah, from Messiah",
+          "description": "A performance of “Hallelujah, from Messiah” by the Tabernacle Choir and Orchestra at Temple Square.",
+          "seoDescription": "A performance of “Hallelujah, from Messiah” by the Tabernacle Choir and Orchestra at Temple Square.",
+          "seoTitle": "Hallelujah, from Messiah",
+          "shareableTitle": "Hallelujah, from Messiah",
+          "thumbnail": {
+            "description": "Choir Pipes Logo White Gold Background",
+            "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/1920,/0/default",
+            "seoDescription": "Choir Pipes Logo White Gold Background",
+            "seoTitle": "No Title",
+            "shareableTitle": "No Title",
+            "title": "No Title",
+            "renditions": [
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!320%2C320/0/default",
+                "width": 320,
+                "height": 320
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!640%2C640/0/default",
+                "width": 640,
+                "height": 640
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!800%2C800/0/default",
+                "width": 800,
+                "height": 800
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!1280%2C1280/0/default",
+                "width": 1280,
+                "height": 1280
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!1600%2C1600/0/default",
+                "width": 1600,
+                "height": 1600
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!1920%2C1920/0/default",
+                "width": 1920,
+                "height": 1920
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!60%2C60/0/default",
+                "width": 60,
+                "height": 60
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!250%2C250/0/default",
+                "width": 250,
+                "height": 250
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!200%2C200/0/default",
+                "width": 200,
+                "height": 200
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!100%2C100/0/default",
+                "width": 100,
+                "height": 100
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!500%2C500/0/default",
+                "width": 500,
+                "height": 500
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Hark! The Herald Angels Sing",
+      "slug": "hark-the-herald-angels-sing-tabernacle-choir",
+      "bookSlug": "tabernacle-choir-music",
+      "bookSectionTitle": "2026",
+      "songNumber": "",
+      "songDate": "2026-12-01",
+      "arrangers": [
+        {
+          "personName": "Mack Wilberg"
+        }
+      ],
+      "artists": [],
+      "authors": [],
+      "composers": [],
+      "instrumentations": [],
+      "musicalFeatures": [],
+      "recordingAvailable": true,
+      "sheetMusicAvailable": false,
+      "videoAvailable": false,
+      "tags": [],
+      "voicings": [],
+      "assets": [
+        {
+          "assetType": "AUDIO_VOCAL_CONGREGATION",
+          "distributionUrl": "https://assets.churchofjesuschrist.org/w45n0o5ffkr9jqdzgat8znwen312tviu1w0eki50-256k-en.mp3",
+          "duration": 215380,
+          "lang": "eng",
+          "title": "Hark! The Herald Angels Sing",
+          "description": "A performance of “Hark! The Herald Angels Sing” by the Tabernacle Choir and Orchestra at Temple Square.",
+          "seoDescription": "A performance of “Hark! The Herald Angels Sing” by the Tabernacle Choir and Orchestra at Temple Square.",
+          "seoTitle": "Hark! The Herald Angels Sing",
+          "shareableTitle": "Hark! The Herald Angels Sing",
+          "thumbnail": {
+            "description": "Choir Pipes Logo White Gold Background",
+            "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/1920,/0/default",
+            "seoDescription": "Choir Pipes Logo White Gold Background",
+            "seoTitle": "No Title",
+            "shareableTitle": "No Title",
+            "title": "No Title",
+            "renditions": [
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!320%2C320/0/default",
+                "width": 320,
+                "height": 320
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!640%2C640/0/default",
+                "width": 640,
+                "height": 640
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!800%2C800/0/default",
+                "width": 800,
+                "height": 800
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!1280%2C1280/0/default",
+                "width": 1280,
+                "height": 1280
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!1600%2C1600/0/default",
+                "width": 1600,
+                "height": 1600
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!1920%2C1920/0/default",
+                "width": 1920,
+                "height": 1920
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!60%2C60/0/default",
+                "width": 60,
+                "height": 60
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!250%2C250/0/default",
+                "width": 250,
+                "height": 250
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!200%2C200/0/default",
+                "width": 200,
+                "height": 200
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!100%2C100/0/default",
+                "width": 100,
+                "height": 100
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!500%2C500/0/default",
+                "width": 500,
+                "height": 500
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Infant Holy, Infant Lowly",
+      "slug": "infant-holy-infant-lowly-tabernacle-choir",
+      "bookSlug": "tabernacle-choir-music",
+      "bookSectionTitle": "2026",
+      "songNumber": "",
+      "songDate": "2026-12-01",
+      "arrangers": [
+        {
+          "personName": "Mack Wilberg"
+        }
+      ],
+      "artists": [],
+      "authors": [],
+      "composers": [],
+      "instrumentations": [],
+      "musicalFeatures": [],
+      "recordingAvailable": true,
+      "sheetMusicAvailable": false,
+      "videoAvailable": false,
+      "tags": [],
+      "voicings": [],
+      "assets": [
+        {
+          "assetType": "AUDIO_VOCAL_CONGREGATION",
+          "distributionUrl": "https://assets.churchofjesuschrist.org/yt87ffjnyoq1z90ixiuafhrx01saqpydkod6gfbr-256k-en.mp3",
+          "duration": 276820,
+          "lang": "eng",
+          "title": "Infant Holy, Infant Lowly",
+          "description": "A performance of “Infant Holy, Infant Lowly” by the Tabernacle Choir and Orchestra at Temple Square.",
+          "seoDescription": "A performance of “Infant Holy, Infant Lowly” by the Tabernacle Choir and Orchestra at Temple Square.",
+          "seoTitle": "Infant Holy, Infant Lowly",
+          "shareableTitle": "Infant Holy, Infant Lowly",
+          "thumbnail": {
+            "description": "Choir Pipes Logo White Gold Background",
+            "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/1920,/0/default",
+            "seoDescription": "Choir Pipes Logo White Gold Background",
+            "seoTitle": "No Title",
+            "shareableTitle": "No Title",
+            "title": "No Title",
+            "renditions": [
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!320%2C320/0/default",
+                "width": 320,
+                "height": 320
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!640%2C640/0/default",
+                "width": 640,
+                "height": 640
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!800%2C800/0/default",
+                "width": 800,
+                "height": 800
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!1280%2C1280/0/default",
+                "width": 1280,
+                "height": 1280
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!1600%2C1600/0/default",
+                "width": 1600,
+                "height": 1600
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!1920%2C1920/0/default",
+                "width": 1920,
+                "height": 1920
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!60%2C60/0/default",
+                "width": 60,
+                "height": 60
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!250%2C250/0/default",
+                "width": 250,
+                "height": 250
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!200%2C200/0/default",
+                "width": 200,
+                "height": 200
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!100%2C100/0/default",
+                "width": 100,
+                "height": 100
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!500%2C500/0/default",
+                "width": 500,
+                "height": 500
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Light Unto Life - Welcome Christmas Morning!",
+      "slug": "light-unto-life-wilberg-tabernacle-choir",
+      "bookSlug": "tabernacle-choir-music",
+      "bookSectionTitle": "2026",
+      "songNumber": "",
+      "songDate": "2026-12-01",
+      "arrangers": [],
+      "artists": [],
+      "authors": [],
+      "composers": [],
+      "instrumentations": [],
+      "musicalFeatures": [],
+      "recordingAvailable": true,
+      "sheetMusicAvailable": false,
+      "videoAvailable": false,
+      "tags": [],
+      "voicings": [],
+      "assets": [
+        {
+          "assetType": "AUDIO_VOCAL_CONGREGATION",
+          "distributionUrl": "https://assets.churchofjesuschrist.org/rehe7emylglpncp9fby6ijuc03be6f7jg1mtsx3k-256k-en.mp3",
+          "duration": 143320,
+          "lang": "eng",
+          "title": "Light Unto Life Welcome Christmas Morning!",
+          "description": "A performance of “Light Unto Life Welcome Christmas Morning!” by the Tabernacle Choir and Orchestra at Temple Square.",
+          "seoDescription": "A performance of “Light Unto Life Welcome Christmas Morning!” by the Tabernacle Choir and Orchestra at Temple Square.",
+          "seoTitle": "Light Unto Life Welcome Christmas Morning!",
+          "shareableTitle": "Light Unto Life Welcome Christmas Morning!",
+          "thumbnail": {
+            "description": "Choir Pipes Logo White Gold Background",
+            "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/1920,/0/default",
+            "seoDescription": "Choir Pipes Logo White Gold Background",
+            "seoTitle": "No Title",
+            "shareableTitle": "No Title",
+            "title": "No Title",
+            "renditions": [
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!320%2C320/0/default",
+                "width": 320,
+                "height": 320
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!640%2C640/0/default",
+                "width": 640,
+                "height": 640
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!800%2C800/0/default",
+                "width": 800,
+                "height": 800
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!1280%2C1280/0/default",
+                "width": 1280,
+                "height": 1280
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!1600%2C1600/0/default",
+                "width": 1600,
+                "height": 1600
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!1920%2C1920/0/default",
+                "width": 1920,
+                "height": 1920
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!60%2C60/0/default",
+                "width": 60,
+                "height": 60
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!250%2C250/0/default",
+                "width": 250,
+                "height": 250
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!200%2C200/0/default",
+                "width": 200,
+                "height": 200
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!100%2C100/0/default",
+                "width": 100,
+                "height": 100
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!500%2C500/0/default",
+                "width": 500,
+                "height": 500
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Sussex Carol",
+      "slug": "sussex-carol-tabernacle-choir",
+      "bookSlug": "tabernacle-choir-music",
+      "bookSectionTitle": "2026",
+      "songNumber": "",
+      "songDate": "2026-12-01",
+      "arrangers": [
+        {
+          "personName": "Mack Wilberg"
+        }
+      ],
+      "artists": [],
+      "authors": [],
+      "composers": [],
+      "instrumentations": [],
+      "musicalFeatures": [],
+      "recordingAvailable": true,
+      "sheetMusicAvailable": false,
+      "videoAvailable": false,
+      "tags": [],
+      "voicings": [],
+      "assets": [
+        {
+          "assetType": "AUDIO_VOCAL_CONGREGATION",
+          "distributionUrl": "https://assets.churchofjesuschrist.org/t394t3dtkl8j165adnv88mostdfrl4x3cuxi8x8d-256k-en.mp3",
+          "duration": 181150,
+          "lang": "eng",
+          "title": "Sussex Carol",
+          "description": "A performance of “Sussex Carol” by the Tabernacle Choir and Orchestra at Temple Square.",
+          "seoDescription": "A performance of “Sussex Carol” by the Tabernacle Choir and Orchestra at Temple Square.",
+          "seoTitle": "Sussex Carol",
+          "shareableTitle": "Sussex Carol",
+          "thumbnail": {
+            "description": "Choir Pipes Logo White Gold Background",
+            "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/1920,/0/default",
+            "seoDescription": "Choir Pipes Logo White Gold Background",
+            "seoTitle": "No Title",
+            "shareableTitle": "No Title",
+            "title": "No Title",
+            "renditions": [
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!320%2C320/0/default",
+                "width": 320,
+                "height": 320
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!640%2C640/0/default",
+                "width": 640,
+                "height": 640
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!800%2C800/0/default",
+                "width": 800,
+                "height": 800
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!1280%2C1280/0/default",
+                "width": 1280,
+                "height": 1280
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!1600%2C1600/0/default",
+                "width": 1600,
+                "height": 1600
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!1920%2C1920/0/default",
+                "width": 1920,
+                "height": 1920
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!60%2C60/0/default",
+                "width": 60,
+                "height": 60
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!250%2C250/0/default",
+                "width": 250,
+                "height": 250
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!200%2C200/0/default",
+                "width": 200,
+                "height": 200
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!100%2C100/0/default",
+                "width": 100,
+                "height": 100
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!500%2C500/0/default",
+                "width": 500,
+                "height": 500
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "The First Noel",
+      "slug": "the-first-noel-tabernacle-choir",
+      "bookSlug": "tabernacle-choir-music",
+      "bookSectionTitle": "2026",
+      "songNumber": "",
+      "songDate": "2026-12-01",
+      "arrangers": [
+        {
+          "personName": "Mack Wilberg"
+        }
+      ],
+      "artists": [],
+      "authors": [],
+      "composers": [],
+      "instrumentations": [],
+      "musicalFeatures": [],
+      "recordingAvailable": true,
+      "sheetMusicAvailable": false,
+      "videoAvailable": false,
+      "tags": [],
+      "voicings": [],
+      "assets": [
+        {
+          "assetType": "AUDIO_VOCAL_CONGREGATION",
+          "distributionUrl": "https://assets.churchofjesuschrist.org/k3suc5sy91f3b7khxq7d9i4c6s8uem42d7rtcbef-256k-en.mp3",
+          "duration": 287920,
+          "lang": "eng",
+          "title": "The First Noel",
+          "description": "A performance of “The First Noel” by the Tabernacle Choir and Orchestra at Temple Square.",
+          "seoDescription": "A performance of “The First Noel” by the Tabernacle Choir and Orchestra at Temple Square.",
+          "seoTitle": "The First Noel",
+          "shareableTitle": "The First Noel",
+          "thumbnail": {
+            "description": "Choir Pipes Logo White Gold Background",
+            "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/1920,/0/default",
+            "seoDescription": "Choir Pipes Logo White Gold Background",
+            "seoTitle": "No Title",
+            "shareableTitle": "No Title",
+            "title": "No Title",
+            "renditions": [
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!320%2C320/0/default",
+                "width": 320,
+                "height": 320
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!640%2C640/0/default",
+                "width": 640,
+                "height": 640
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!800%2C800/0/default",
+                "width": 800,
+                "height": 800
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!1280%2C1280/0/default",
+                "width": 1280,
+                "height": 1280
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!1600%2C1600/0/default",
+                "width": 1600,
+                "height": 1600
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!1920%2C1920/0/default",
+                "width": 1920,
+                "height": 1920
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!60%2C60/0/default",
+                "width": 60,
+                "height": 60
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!250%2C250/0/default",
+                "width": 250,
+                "height": 250
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!200%2C200/0/default",
+                "width": 200,
+                "height": 200
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!100%2C100/0/default",
+                "width": 100,
+                "height": 100
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!500%2C500/0/default",
+                "width": 500,
+                "height": 500
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "‘Tis Joy When Moon and Stars Above",
+      "slug": "tis-joy-when-moon-and-stars-above-tabernacle-choir",
+      "bookSlug": "tabernacle-choir-music",
+      "bookSectionTitle": "2026",
+      "songNumber": "",
+      "songDate": "2026-12-01",
+      "arrangers": [
+        {
+          "personName": "Mack Wilberg"
+        }
+      ],
+      "artists": [],
+      "authors": [
+        {
+          "personName": "David T. Warner"
+        }
+      ],
+      "composers": [
+        {
+          "personName": "English melody"
+        }
+      ],
+      "instrumentations": [],
+      "musicalFeatures": [],
+      "recordingAvailable": true,
+      "sheetMusicAvailable": false,
+      "videoAvailable": false,
+      "tags": [],
+      "voicings": [],
+      "assets": [
+        {
+          "assetType": "AUDIO_VOCAL_CONGREGATION",
+          "distributionUrl": "https://assets.churchofjesuschrist.org/ylercgvgzpfcf7nhdlx6cx2d86czuro0bavlqvu0-256k-en.mp3",
+          "duration": 134260,
+          "lang": "eng",
+          "title": "Tis Joy When Moon and Stars Above",
+          "description": "A performance of “'Tis Joy When Moon and Stars Above” by the Tabernacle Choir and Orchestra at Temple Square.",
+          "seoDescription": "A performance of “'Tis Joy When Moon and Stars Above” by the Tabernacle Choir and Orchestra at Temple Square.",
+          "seoTitle": "Tis Joy When Moon and Stars Above",
+          "shareableTitle": "Tis Joy When Moon and Stars Above",
+          "thumbnail": {
+            "description": "Choir Pipes Logo White Gold Background",
+            "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/1920,/0/default",
+            "seoDescription": "Choir Pipes Logo White Gold Background",
+            "seoTitle": "No Title",
+            "shareableTitle": "No Title",
+            "title": "No Title",
+            "renditions": [
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!320%2C320/0/default",
+                "width": 320,
+                "height": 320
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!640%2C640/0/default",
+                "width": 640,
+                "height": 640
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!800%2C800/0/default",
+                "width": 800,
+                "height": 800
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!1280%2C1280/0/default",
+                "width": 1280,
+                "height": 1280
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!1600%2C1600/0/default",
+                "width": 1600,
+                "height": 1600
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!1920%2C1920/0/default",
+                "width": 1920,
+                "height": 1920
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!60%2C60/0/default",
+                "width": 60,
+                "height": 60
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!250%2C250/0/default",
+                "width": 250,
+                "height": 250
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!200%2C200/0/default",
+                "width": 200,
+                "height": 200
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!100%2C100/0/default",
+                "width": 100,
+                "height": 100
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!500%2C500/0/default",
+                "width": 500,
+                "height": 500
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Whence Is That Goodly Fragrance Flowing?",
+      "slug": "whence-is-that-goodly-fragrance-flowing-tabernacle-choir",
+      "bookSlug": "tabernacle-choir-music",
+      "bookSectionTitle": "2026",
+      "songNumber": "",
+      "songDate": "2026-12-01",
+      "arrangers": [
+        {
+          "personName": "Mack Wilberg"
+        }
+      ],
+      "artists": [],
+      "authors": [],
+      "composers": [],
+      "instrumentations": [],
+      "musicalFeatures": [],
+      "recordingAvailable": true,
+      "sheetMusicAvailable": false,
+      "videoAvailable": false,
+      "tags": [],
+      "voicings": [],
+      "assets": [
+        {
+          "assetType": "AUDIO_VOCAL_CONGREGATION",
+          "distributionUrl": "https://assets.churchofjesuschrist.org/gnpel6g88n8t8q75jr5ip81dr2wzflx13nmrmadh-256k-en.mp3",
+          "duration": 202220,
+          "lang": "eng",
+          "title": "Whence Is That Goodly Fragrance Flowing",
+          "description": "A performance of “Whence Is That Goodly Fragrance Flowing?” by the Tabernacle Choir and Orchestra at Temple Square.",
+          "seoDescription": "A performance of “Whence Is That Goodly Fragrance Flowing?” by the Tabernacle Choir and Orchestra at Temple Square.",
+          "seoTitle": "Whence Is That Goodly Fragrance Flowing",
+          "shareableTitle": "Whence Is That Goodly Fragrance Flowing",
+          "thumbnail": {
+            "description": "Choir Pipes Logo White Gold Background",
+            "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/1920,/0/default",
+            "seoDescription": "Choir Pipes Logo White Gold Background",
+            "seoTitle": "No Title",
+            "shareableTitle": "No Title",
+            "title": "No Title",
+            "renditions": [
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!320%2C320/0/default",
+                "width": 320,
+                "height": 320
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!640%2C640/0/default",
+                "width": 640,
+                "height": 640
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!800%2C800/0/default",
+                "width": 800,
+                "height": 800
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!1280%2C1280/0/default",
+                "width": 1280,
+                "height": 1280
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!1600%2C1600/0/default",
+                "width": 1600,
+                "height": 1600
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!1920%2C1920/0/default",
+                "width": 1920,
+                "height": 1920
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!60%2C60/0/default",
+                "width": 60,
+                "height": 60
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!250%2C250/0/default",
+                "width": 250,
+                "height": 250
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!200%2C200/0/default",
+                "width": 200,
+                "height": 200
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!100%2C100/0/default",
+                "width": 100,
+                "height": 100
+              },
+              {
+                "distributionUrl": "https://www.churchofjesuschrist.org/imgs/986bmwydwdfnsyobam5whhvk4etbdvi97oal2tp0/full/!500%2C500/0/default",
+                "width": 500,
+                "height": 500
+              }
+            ]
+          }
+        }
+      ]
     }
   ],
   "limit": 500,
   "offset": 0,
-  "total": 48
+  "total": 60
 }

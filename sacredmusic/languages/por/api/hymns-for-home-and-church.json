@@ -5909,11 +5909,7 @@
         "trabalho do templo",
         "união"
       ],
-      "voicings": [
-        {
-          "name": "Unison"
-        }
-      ],
+      "voicings": [],
       "assets": [
         {
           "assetType": "AUDIO_VOCAL_CHILDREN",
@@ -8943,11 +8939,7 @@
         "louvar",
         "peace"
       ],
-      "voicings": [
-        {
-          "name": "Unison"
-        }
-      ],
+      "voicings": [],
       "assets": [
         {
           "assetType": "AUDIO_VOCAL_CHILDREN",

@@ -10731,9 +10731,48 @@
         }
       ],
       "assets": []
+    },
+    {
+      "title": "さあ来て⾒てごらん",
+      "slug": "come-and-see-2027",
+      "bookSlug": "music-from-the-friend",
+      "bookSectionTitle": "2027",
+      "songNumber": "",
+      "songDate": "2027-01-01",
+      "arrangers": [],
+      "artists": [],
+      "authors": [
+        {
+          "personName": "NeVille・Melody"
+        }
+      ],
+      "composers": [
+        {
+          "personName": "NeVille・Melody"
+        }
+      ],
+      "instrumentations": [
+        {
+          "name": "Voice"
+        },
+        {
+          "name": "Piano"
+        }
+      ],
+      "musicalFeatures": [],
+      "recordingAvailable": false,
+      "sheetMusicAvailable": true,
+      "videoAvailable": false,
+      "tags": [],
+      "voicings": [
+        {
+          "name": "Unison"
+        }
+      ],
+      "assets": []
     }
   ],
   "limit": 500,
   "offset": 0,
-  "total": 115
+  "total": 116
 }

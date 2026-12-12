@@ -8531,11 +8531,7 @@
         "Études",
         "écritures"
       ],
-      "voicings": [
-        {
-          "name": "Unison"
-        }
-      ],
+      "voicings": [],
       "assets": [
         {
           "assetType": "AUDIO_ACCOMPANIMENT",
@@ -16145,11 +16141,7 @@
         "supplication",
         "épreuves"
       ],
-      "voicings": [
-        {
-          "name": "Unison"
-        }
-      ],
+      "voicings": [],
       "assets": [
         {
           "assetType": "AUDIO_VOCAL_CONGREGATION",
@@ -17992,7 +17984,11 @@
         "vie de disciple",
         "vérité"
       ],
-      "voicings": [],
+      "voicings": [
+        {
+          "name": "Unison"
+        }
+      ],
       "assets": [
         {
           "assetType": "AUDIO_VOCAL",
